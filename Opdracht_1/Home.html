@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+.navbar {
+  overflow: hidden;
+  background-color: #333; 
+}
+
+.navbar a {
+  float: left;
+  font-size: 16px;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.subnav {
+  float: left;
+  overflow: hidden;
+}
+
+.subnav .subnavbtn {
+  font-size: 16px;  
+  border: none;
+  outline: none;
+  color: white;
+  padding: 14px 16px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+}
+
+.navbar a:hover, .subnav:hover .subnavbtn {
+  background-color: rgb(0, 125, 23);
+}
+
+.subnav-content {
+  display: none;
+  position: absolute;
+  left: 0;
+  background-color: rgb(0, 125, 23);
+  width: 100%;
+  z-index: 1;
+}
+
+.subnav-content a {
+  float: left;
+  color: white;
+  text-decoration: none;
+}
+
+.subnav-content a:hover {
+  background-color: #eee;
+  color: black;
+}
+
+.subnav:hover .subnav-content {
+  display: block;
+}
+</style>
+<meta charset="utf-8">
+<title>Over Italie</title>
+</head>
+
+
+<body style="background-color:powderblue">
+<div class="navbar">
+  <a href="Home.html">Home</a>
+  <div class="subnav">
+    <button class="subnavbtn">Politieke Geografie <i class="fa fa-caret-down"></i></button>
+    <div class="subnav-content">
+      <a href="Locatie.html">Locatie</a>
+      <a href="Regi.html">Regios</a>
+    </div>
+  </div> 
+  <a href="FysiG.html">Fysieke Geografie</a>
+  <div class="subnav">
+    <button class="subnavbtn">Demografie en Cultuur <i class="fa fa-caret-down"></i></button>
+    <div class="subnav-content">
+      <a href="Etni.html">Etniciteit</a>
+      <a href="Taal.html">Taal</a>
+      <a href="Reli.html">Religie</a>
+    </div>
+  </div> 
+  <a href="Gesch.html">Geschiedenis</a>
+  <a href="Bronn.html">Bronnen</a>
+</div>
+
+
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/0/03/Flag_of_Italy.svg/960px-Flag_of_Italy.svg.png" alt="Italiaanse Vlag" width="50%" height="50%">
+
+<p style="text-align:center;">
+Italië is een van de meest bezochte landen ter wereld, met meer dan 58 miljoen internationale toeristen in 2019.<br>
+Het land heeft een oppervlakte van 301.340 km² en een bevolking van ongeveer 60 miljoen mensen. De officiële taal is Italiaans en de munteenheid is de euro. Het land heeft een rijke geschiedenis en cultuur, met invloeden van de Romeinse, Byzantijnse, en Renaissance-periodes. Italië staat bekend om zijn kunst, architectuur, mode, keuken en wijnproductie.
+Er bestaat niet zoiets als één type Italiaan. Mensen uit Sicilië zouden een vertaler nodig hebben om mensen in Veneto te
+begrijpen. Napolitanen zien er ongelooflijk anders uit dan mensen uit Milaan. En mensen uit Zuid-Tirol spreken voornamelijk
+Duits.</p>
+
+<!--CHECK LIST-->
+<form action="/action_page.php">
+  <input type="checkbox" id="vehicle1" name="vehicle1" value="Bike">
+  <label for="vehicle1"> Ik ben ooit naar Italië geweest</label><br>
+
+  Ik heb ooit Italiaans eten gegeten<br>
+  <input type="radio" id="vehicle2" name="fav_language" value="HTML">
+  <label for="vehicle2">Ja</label><br>
+  <input type="radio" id="vehicle2,5" name="fav_language" value="CSS">
+  <label for="vehicle2,5">Nee</label><br>
+
+  <input type="checkbox" id="vehicle3" name="vehicle3" value="Car">
+  <label for="vehicle3"> Ik heb ooit Italiaanse wijn gedronken </label><br>
+ 
+  <input type="checkbox" id="vehicle4" name="vehicle4" value="Car">
+  <label for="vehicle4"> Ik ken een Italiaan</label><br>
+
+  <input type="checkbox" id="vehicle5" name="vehicle5" value="Car">
+  <label for="vehicle5"> Ik heb ooit Italiaanse muziek gehoord </label><br> 
+ 
+  <input type="checkbox" id="vehicle6" name="vehicle6" value="Boat">
+  <label for="vehicle6"> Ik heb ooit Italiaanse kust bekeken </label><br>
+
+  <label for="fname">First name:</label><br>
+  <input type="text" id="fname" name="fname" value="Name"><br><br>
+ 
+  <input type="submit" value="Submit">
+</form>
+
+
+
+
+
+</body>
+</html>
