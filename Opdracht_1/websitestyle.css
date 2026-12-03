@@ -156,3 +156,11 @@ table, th, td {
   font-weight: bold;
   text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
 }
+
+.videowithtext {
+  display: flex;
+  flex-wrap: wrap;
+}
+.flex-child {
+  flex: 1;
+}
